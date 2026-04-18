@@ -1,0 +1,7 @@
+Name: ebtisam
+Address: gaza
+Phone: 05922345655333
+Date: 2026-03-31
+Skills: [HTML]
+Cover Letter:
+love your self

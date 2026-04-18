@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/24.0.1"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="job.application.system.FXMLDocumentController"
+      spacing="10"
+      style="-fx-background-color: lightblue;"
+      alignment="CENTER">
+
+    
+    <HBox spacing="10">
+        <Label text="Name:"/>
+        <TextField fx:id="nameField"/>
+    </HBox>
+
+    
+    <HBox spacing="10">
+        <Label text="Address:"/>
+        <TextField fx:id="addressField"/>
+    </HBox>
+
+    
+    <HBox spacing="10">
+        <Label text="Phone:"/>
+        <TextField fx:id="phoneField"/>
+    </HBox>
+
+   
+    <VBox spacing="5">
+        <Label text="Marital Status"/>
+        <HBox spacing="10">
+       <RadioButton fx:id="singleRadio" text="Single"/>
+       <RadioButton fx:id="marriedRadio" text="Married"/>
+        <RadioButton fx:id="divorcedRadio" text="Divorced"/>
+       </HBox>
+        
+        
+       
+    </VBox>
+
+   
+    <DatePicker fx:id="datePicker"/>
+
+    
+    <HBox spacing="10">
+        <Button text="Upload Image" onAction="#uploadImage"/>
+        <ImageView fx:id="imageView" fitHeight="100" fitWidth="120"/>
+    </HBox>
+
+    
+    <HBox spacing="10">
+        <ListView fx:id="availableList" prefWidth="150"/>
+        <VBox spacing="10">
+            <Button text="Add" onAction="#addSkill"/>
+            <Button text="Remove" onAction="#removeSkill"/>
+        </VBox>
+        <ListView fx:id="selectedList" prefWidth="150"/>
+    </HBox>
+
+  
+    <HBox spacing="10">
+        <Button text="Upload Cover" onAction="#uploadCover"/>
+        <TextArea fx:id="coverArea" prefWidth="200" prefHeight="100"/>
+    </HBox>
+
+    
+    <HBox spacing="10">
+        <Slider fx:id="fontSlider" min="10" max="30"/>
+        <ColorPicker fx:id="colorPicker"/>
+    </HBox>
+
+    
+    <MenuBar>
+        <menus>
+
+            <Menu text="File">
+                <MenuItem text="Close" onAction="#exitApp"/>
+            </Menu>
+
+            <Menu text="Appearance">
+
+                <Menu text="Font Family">
+                    <MenuItem text="Arial" onAction="#fontArial"/>
+                    <MenuItem text="Times" onAction="#fontTimes"/>
+                </Menu>
+
+                <Menu text="Font Size">
+                    <MenuItem text="Small" onAction="#fontSmall"/>
+                    <MenuItem text="Large" onAction="#fontLarge"/>
+                </Menu>
+
+                <Menu text="Font Style">
+                    <MenuItem text="Bold" onAction="#fontBold"/>
+                    <MenuItem text="Italic" onAction="#fontItalic"/>
+                </Menu>
+
+            </Menu>
+
+            <Menu text="Help">
+                <MenuItem text="About" onAction="#about"/>
+            </Menu>
+
+        </menus>
+    </MenuBar>
+
+   
+    <Button text="Save" onAction="#save"/>
+
+</VBox>
